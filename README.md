@@ -1,1 +1,2 @@
-# COMP1850-Programming
+# All About Me
+
